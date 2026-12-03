@@ -1,5 +1,5 @@
 # EX01 Developing a Simple Webserver
-## Date:
+
 
 ## AIM:
 To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
@@ -35,11 +35,11 @@ Start the server script and check for errors.
 ### Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
-## PROGRAM:
+## PROGRAM: 
 
 
-## OUTPUT:
-
+## OUTPUT:  http://127.0.0.1:8000/
+26015458   Kavin.M
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
